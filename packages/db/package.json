@@ -28,8 +28,8 @@
     "@pti/eslint-config": "workspace:*",
     "@pti/tsconfig": "workspace:*",
     "drizzle-kit": "^0.31.11",
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "tsx": "^4.23.15",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   }
 }
